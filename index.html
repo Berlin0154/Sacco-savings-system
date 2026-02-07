@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SACCO Savings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💰 SACCO Savings System</h1>
+
+    <div class="form-group">
+      <input type="text" id="name" placeholder="Enter member name">
+      <input type="number" id="amount" placeholder="Enter amount">
+    </div>
+
+    <div class="buttons">
+      <button onclick="addMember()">Add Member</button>
+      <button onclick="deposit()">Deposit</button>
+      <button onclick="withdraw()">Withdraw</button>
+      <button onclick="checkBalance()">Check Balance</button>
+      <button onclick="showMembers()">Show All Members</button>
+      <button onclick="removeMember()">Remove Member</button>
+    </div>
+
+    <h3>Output:</h3>
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
